@@ -1,0 +1,204 @@
+/*Your Code Here*/
+
+/*Write selector/rule property to add your border when
+links in the navigation are in the hover or focus state.*/
+
+nav {
+     justify-items: left;
+}
+
+nav a:focus {
+     border: dotted 2px purple;
+}
+
+nav a:hover {
+     border: dotted 2px purple;
+}
+
+
+/*Write selector/rule property to position the default position for the skip class element*/
+
+.skip a {
+     position: absolute;
+     top: -65px;
+}
+
+
+/*Write selector/rule property to position the skip class element when it is in focus*/
+
+.skip a:focus-visible {
+     top: 25px;
+}
+
+
+/*Write selector/rule property to style all elements when in focus*/
+
+*:focus {
+     border: dashed 5px green;
+}
+
+/*Write selector/rule property to style the container */
+
+.container {
+     display: grid;
+     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+     grid-auto-rows: auto;
+     gap: 13px;
+}
+
+
+/*Write selector/rule property to add the background image to the first div in the grid and place it in the grid. */
+.container > :first-child {
+     grid-column: 1 / -1;
+     background-image: url("../images/header.jpg");
+}
+
+/* Steps 6 and 7: Write the selector/rule properties to  place the next five elements in the next
+ five rows in the grid. */
+
+      /*This will be a lot of rules.... but be strategic and combine selectors*/
+
+.accounts, .onlinebanking, .security, .loans, .contact {
+     grid-column: 2 / 5;
+}
+
+.accounts {
+     grid-row-start: 2;
+}
+
+.onlinebanking {
+     grid-row-start: 3;
+}
+
+.security {
+     grid-row-start: 4;
+}
+
+.loans {
+     grid-row-start: 5;
+}
+
+.contact {
+     grid-row-start: 6;
+}
+
+.accounts-image, .onlinebanking-image, .security-image, .loans-image,
+.contact-image {
+     grid-column: 1 / -1;
+     max-height: 675px;
+     overflow: hidden;
+}
+
+.accounts-image {
+     grid-row-start: 2;
+}
+
+.accounts-image img {
+     width: 100%;
+     height: 100%;
+}
+
+.onlinebanking-image {
+     grid-row-start: 3;
+}
+
+.onlinebanking-image img {
+     width: 100%;
+     height: 100%;
+}
+
+.security-image {
+     grid-row-start: 4;
+}
+
+.security-image img {
+     width: 100%;
+     height: 100%;
+}
+
+.loans-image {
+     grid-row-start: 5;
+}
+
+.loans-image img {
+     width: 100%;
+     height: 100%;
+}
+
+.contact-image {
+     grid-row-start: 6;
+}
+
+.contact-image img {
+     width: 100%;
+     height: 100%;
+}
+
+
+ /* Step 8: Write the selector/rule property to style the .text-block class. */
+
+.text-block {
+     margin: auto;
+     text-align: center;
+     
+}
+
+.text-block ul {
+     text-align: left;
+}
+
+
+/* Add your media query here */
+
+@media (min-width: 825px) {
+
+
+  /* Step 10: Write the selector/rule property to style the nav element */
+
+     nav {
+          justify-items: right;
+          padding-top: 35px;
+          padding-left: 0;
+          padding-right: 0;
+     }
+
+ 
+  /* Step 11: Write the selector/rule property to update the .container class */
+
+     .container {
+          /* display: grid; */
+          grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+          grid-auto-rows: auto;
+     }
+
+
+  /* Steps 12 - 15: Update the grid-column property of the grid's children (where-needed)*/
+
+     .accounts, .security, .contact {
+          grid-column: 4 / 7;
+     }
+
+     .onlinebanking, .loans {
+          grid-column: 2 / 5;
+     }
+
+     .accounts-image, .security-image, .contact-image {
+          grid-column: 1 / 6;
+     }
+
+     .onlinebanking-image, .loans-image {
+          grid-column: 3 / 8;
+     }
+
+
+ /* Step 16: Write the selector/rule property to update the .text-block class */
+
+     .text-block {
+          max-height: 235px;
+          overflow: auto;
+     }
+
+ }
+
+
+ /* HINT: tabindex! see lecture slides */
